@@ -7,4 +7,4 @@ a = p*(1+r/100)**t
 ci = a - p
 
 print(f"Your total amount is: {a}")
-print(f"Your compound interest is: {ci}")
+print(f"Your compound interest is: {round(ci,2)}")
